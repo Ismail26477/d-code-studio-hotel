@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Luxury Hotel Light Theme */
+    --background: 40 20% 98%;
+    --foreground: 30 10% 15%;
+
+    --card: 40 25% 97%;
+    --card-foreground: 30 10% 15%;
+
+    --popover: 40 25% 97%;
+    --popover-foreground: 30 10% 15%;
+
+    /* Deep charcoal navy - elegant primary */
+    --primary: 220 25% 20%;
+    --primary-foreground: 40 20% 98%;
+
+    /* Warm cream secondary */
+    --secondary: 38 30% 92%;
+    --secondary-foreground: 30 10% 15%;
+
+    /* Muted warm tones */
+    --muted: 35 20% 90%;
+    --muted-foreground: 30 10% 45%;
+
+    /* Luxury gold accent */
+    --accent: 38 70% 50%;
+    --accent-foreground: 40 20% 98%;
+
+    /* Gold variations */
+    --gold: 38 70% 50%;
+    --gold-light: 40 60% 65%;
+    --gold-dark: 35 75% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 25% 88%;
+    --input: 35 25% 88%;
+    --ring: 38 70% 50%;
+
+    --radius: 0.5rem;
+
+    /* Luxury Hotel specific tokens */
+    --hero-overlay: linear-gradient(to bottom, hsla(220, 25%, 10%, 0.4), hsla(220, 25%, 10%, 0.7));
+    --gold-gradient: linear-gradient(135deg, hsl(38, 70%, 50%), hsl(45, 80%, 60%));
+    --dark-gradient: linear-gradient(180deg, hsl(220, 25%, 15%), hsl(220, 25%, 10%));
+    --card-shadow: 0 10px 40px -10px hsla(30, 10%, 15%, 0.15);
+    --card-shadow-hover: 0 20px 50px -15px hsla(30, 10%, 15%, 0.25);
+    --text-shadow-hero: 0 2px 20px hsla(220, 25%, 10%, 0.5);
+
+    /* Sidebar variables */
+    --sidebar-background: 40 20% 96%;
+    --sidebar-foreground: 30 10% 25%;
+    --sidebar-primary: 220 25% 20%;
+    --sidebar-primary-foreground: 40 20% 98%;
+    --sidebar-accent: 38 70% 50%;
+    --sidebar-accent-foreground: 40 20% 98%;
+    --sidebar-border: 35 25% 88%;
+    --sidebar-ring: 38 70% 50%;
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --primary: 40 20% 95%;
+    --primary-foreground: 220 25% 10%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 40 20% 95%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 40 15% 60%;
+
+    --accent: 38 70% 55%;
+    --accent-foreground: 220 25% 10%;
+
+    --gold: 38 70% 55%;
+    --gold-light: 40 60% 70%;
+    --gold-dark: 35 75% 45%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 38 70% 55%;
+
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 40 20% 90%;
+    --sidebar-primary: 38 70% 55%;
+    --sidebar-primary-foreground: 220 25% 10%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 38 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .text-gold-gradient {
+    background: linear-gradient(135deg, hsl(38, 70%, 50%), hsl(45, 80%, 60%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, hsl(38, 70%, 50%), hsl(45, 80%, 60%));
+  }
+
+  .bg-dark-gradient {
+    background: linear-gradient(180deg, hsl(220, 25%, 15%), hsl(220, 25%, 10%));
+  }
+
+  .hero-overlay {
+    background: linear-gradient(to bottom, hsla(220, 25%, 10%, 0.4), hsla(220, 25%, 10%, 0.7));
+  }
+
+  .card-shadow {
+    box-shadow: 0 10px 40px -10px hsla(30, 10%, 15%, 0.15);
+  }
+
+  .card-shadow-hover {
+    box-shadow: 0 20px 50px -15px hsla(30, 10%, 15%, 0.25);
+  }
+
+  .text-shadow-hero {
+    text-shadow: 0 2px 20px hsla(220, 25%, 10%, 0.5);
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--gold));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--gold-dark));
+}
